@@ -1,4 +1,5 @@
 ## Hi there 👋
+This is me ,the big guy learning to cloud on learn to cloud 
 
 <!--
 **chukwuyenumchimkanma-tech/chukwuyenumchimkanma-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
